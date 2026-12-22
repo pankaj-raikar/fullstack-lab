@@ -1,0 +1,12 @@
+{
+  "name": "prg2",
+  "version": "1.0.0",
+  "description": "Express.js form handling with GET and POST methods",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
