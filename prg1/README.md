@@ -52,3 +52,24 @@ prg1/
 ├── package.json
 └── README.md
 ```
+
+## Viva Questions & Answers
+
+1. **What is Express.js?**
+   A minimal, flexible Node.js web framework used to build servers and REST APIs with simple routing and middleware support.
+
+2. **What is the purpose of `app.use(express.json())`?**
+   It is built-in middleware that parses incoming JSON request bodies and attaches the parsed object to `req.body`.
+
+3. **What is the difference between `PUT` and `PATCH`?**
+   `PUT` replaces the entire resource, whereas `PATCH` applies a partial update to specific fields.
+
+4. **What is the difference between `req.params` and `req.body`?**
+   `req.params` holds route parameters from the URL (e.g., `/books/:id`), while `req.body` holds the payload sent in the HTTP request body (usually in `POST`/`PUT`/`PATCH`).
+
+5. **What do HTTP status codes `200`, `201`, and `404` mean?**
+   `200` = OK (success), `201` = Created (new resource created), `404` = Not Found (resource does not exist).
+
+6. **What is the limitation of an in-memory array as a data store?**
+   All added or modified data is lost whenever the server restarts.
+

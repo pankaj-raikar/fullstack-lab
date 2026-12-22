@@ -76,3 +76,24 @@ prg7/
 ├── queries.js
 └── README.md
 ```
+
+## Viva Questions & Answers
+
+1. **What is MongoDB?**
+   A NoSQL, document-oriented database that stores data in flexible, JSON-like BSON documents inside collections instead of tables and rows.
+
+2. **Name some MongoDB comparison operators.**
+   `$eq` (equal), `$ne` (not equal), `$gt` (greater than), `$gte` (greater than or equal), `$lt` (less than), `$lte` (less than or equal), `$in` (matches any value in an array).
+
+3. **What is the difference between implicit `$and` and explicit `$or`?**
+   Listing multiple fields in one filter object (e.g., `{ department: "Engineering", performance_score: { $gte: 4.5 } }`) acts as an implicit `$and` (all conditions must match). `$or` takes an array of conditions and matches if **any** condition is true.
+
+4. **What does `$in` do?**
+   It matches documents where a field's value equals any value in the specified array (e.g., `{ department: { $in: ["HR", "Sales"] } }`).
+
+5. **How do you store and compare dates in MongoDB?**
+   Using `new Date("YYYY-MM-DD")`, which can then be compared with operators like `$lt`, `$lte`, `$gt`, and `$gte`.
+
+6. **What command inserts multiple documents at once in `mongosh`?**
+   `db.<collection>.insertMany([ ... ])`.
+

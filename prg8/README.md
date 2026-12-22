@@ -86,3 +86,24 @@ prg8/
 ├── catalog.js
 └── README.md
 ```
+
+## Viva Questions & Answers
+
+1. **What is an aggregation pipeline in MongoDB?**
+   A sequence of data-processing stages (like `$match`, `$project`, `$sort`, `$group`) where the output of one stage flows as input to the next to filter, transform, and analyze documents.
+
+2. **Why is a text index mandatory for `$text` search?**
+   Without a text index, MongoDB throws an error when running `$text`. The index maps keywords from specified fields to documents so text searches are fast.
+
+3. **How many text indexes can a single MongoDB collection have?**
+   At most **one** text index per collection (though it can cover multiple fields like `name`, `description`, and `tags`).
+
+4. **How does `$search: "durable backpack"` match documents?**
+   By default, space-separated words act as an **OR** condition — MongoDB returns documents containing `"durable"`, `"backpack"`, or both.
+
+5. **What is `{ $meta: "textScore" }` used for?**
+   It retrieves the relevance score calculated by `$text` for each matched document. A higher score means a better match.
+
+6. **What does the `$project` stage do?**
+   It reshapes each output document by selecting which fields to include (`1`), exclude (`_id: 0`), or compute (like `score`).
+
